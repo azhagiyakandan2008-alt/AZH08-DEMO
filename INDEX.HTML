@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>OTP Login System v2</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="topbar">
+    <span>🔐 AZH08-DATABASE</span>
+    <span class="timer" id="timer">OTP: --</span>
+  </div>
+
+  <button onclick="toggleMode()">🌙 Toggle Mode</button>
+
+  <h3 style="text-align:center;">OTP Login System v2</h3>
+
+  <input type="text" id="user" placeholder="Username">
+  <input type="password" id="pass" placeholder="Password">
+
+  <div class="row">
+    <button class="small" onclick="signup()">Sign Up</button>
+    <button class="small" onclick="login()">Login</button>
+  </div>
+
+  <button onclick="sendOTP()">📩 Send OTP</button>
+
+  <input type="text" id="otpInput" placeholder="Enter OTP">
+
+  <button onclick="verifyOTP()">🔐 Verify OTP</button>
+
+  <div class="msg" id="msg"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
